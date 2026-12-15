@@ -2106,7 +2106,15 @@
   <style>
     .dharma-brand {display:flex;align-items:center;justify-content:center;padding:24px 20px 8px}
     .dharma-logo {display:block;width:120px;height:120px;object-fit:contain;border-radius:8px}
-    .prod-brand-logo {display:block;width:28px;height:28px;object-fit:contain;border-radius:4px;flex-shrink:0}
+    .supplement-motion {position:relative;display:grid;place-items:center;width:30px;height:30px;flex-shrink:0;isolation:isolate}
+    .supplement-motion::before,.supplement-motion::after {content:"";position:absolute;inset:1px;border:1px solid rgba(197,231,210,.4);border-radius:50%;transform:rotate(-25deg) scaleY(.55);animation:supplement-orbit 5s linear infinite}
+    .supplement-motion::after {inset:4px -2px;border-color:transparent transparent #e9b77c transparent;animation-direction:reverse;animation-duration:3.8s}
+    .supplement-capsule {position:relative;width:13px;height:25px;border-radius:9px;background:linear-gradient(to bottom,#faf4dd 0%,#dce9cd 49%,#74ac7f 50%,#32745c 100%);border:1px solid rgba(255,255,255,.75);box-shadow:inset 3px 0 4px rgba(255,255,255,.5),inset -3px 0 4px rgba(10,49,35,.22),0 3px 7px #0c302b66;animation:supplement-spin 4.8s linear infinite;z-index:1}
+    .supplement-capsule::before {content:"";position:absolute;top:3px;left:3px;width:3px;height:7px;background:#fff9;border-radius:4px}
+    .supplement-capsule::after {content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:#285a4544}
+    @keyframes supplement-spin {0%{transform:translateY(0) rotate(-35deg) rotateY(0deg)}25%{transform:translateY(-2px) rotate(55deg) rotateY(90deg)}50%{transform:translateY(0) rotate(145deg) rotateY(180deg)}75%{transform:translateY(2px) rotate(235deg) rotateY(270deg)}100%{transform:translateY(0) rotate(325deg) rotateY(360deg)}}
+    @keyframes supplement-orbit {from{transform:rotate(0deg) scaleY(.55)}to{transform:rotate(360deg) scaleY(.55)}}
+    @media(prefers-reduced-motion:reduce){.supplement-capsule,.supplement-motion::before,.supplement-motion::after{animation:none}.supplement-capsule{transform:rotate(-35deg)}}
     footer .mark .dharma-logo {width:64px;height:64px;margin-bottom:8px}
   </style>
   <div class="dharma-brand">
@@ -2116,7 +2124,7 @@
   <div class="prod-switch-bar" style="border-width: 0px; padding: 20px 16px">
     <div aria-label="Choose your product" class="prod-switch" role="tablist">
       <span aria-hidden="true" class="prod-thumb"></span>
-      <button aria-selected="true" class="prod-opt" data-product-btn="seamoss" role="tab" type="button"><img class="prod-brand-logo" src="/NEW%20LOGO%201.jpg" alt="" width="28" height="28"/><span style="white-space:nowrap">Berberine Plus</span></button>
+      <button aria-selected="true" class="prod-opt" data-product-btn="seamoss" role="tab" type="button"><span class="supplement-motion" aria-hidden="true"><span class="supplement-capsule"></span></span><span style="white-space:nowrap">Berberine Plus</span></button>
     </div>
   </div>
   <!-- ── MARQUEE · SEA MOSS ──────────────────────────────── -->
