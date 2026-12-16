@@ -1,4 +1,17 @@
-# React + Vite
+# Dharma Creator Playbook
+
+## Changing library videos
+
+In `index.html`, change a `.vidlib-item` element's `data-src` to either:
+
+- A full public TikTok URL: `https://www.tiktok.com/@creator/video/6718335390845095173`
+- A direct MP4 URL or local path: `/uploads/my-video.mp4` (file in `public/uploads/`).
+
+Players load when the video library opens. TikTok links use the official embedded player. Short links such as `vm.tiktok.com` must first be opened in a browser and replaced with the full video URL. Every player includes a link to the original video. TikTok availability depends on the original post remaining accessible.
+
+For MP4s, set `data-poster` and the card's `background-image` to your thumbnail. TikTok players do not need a poster once loaded. The animated examples elsewhere in the guide remain GIF images; this URL support applies to video library cards.
+
+## Development template
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
