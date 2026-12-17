@@ -78,6 +78,8 @@ body[data-mood] .philosophy { background: linear-gradient(125deg, #164d3df2, #34
 .bignum { color: #a18032 !important; opacity: .16; }
 .benefits-toggle, .hooks-toggle { background: #ffffff60; }
 .benefits-toggle:hover, .hooks-toggle:hover { background: #f7f3e5d9; }
+.benefits-toggle, .benefits-toggle .title { color: var(--green-deep); }
+.benefits-toggle .kicker { color: var(--ink-soft); }
 .move, .reminder, .benefit .ex { background: #eef5ecb3; border-color: #cbddc9; }
 .timeline-frame::before, .benefits-frame::before, .compliance-frame::before { background: linear-gradient(90deg, #28694f, #c2a45e, #e5d6aa); }
 .say { background: #e6f2e5a6; }
