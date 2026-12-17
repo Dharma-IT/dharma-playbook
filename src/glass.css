@@ -1,4 +1,9 @@
 /* Dharma glass theme. Warning surfaces retain their red semantic colors. */
+/* Keep every text style, including inline styles and generated labels, in Arial. */
+*, *::before, *::after {
+  font-family: Arial, Helvetica, sans-serif !important;
+}
+
 :root, body[data-mood] {
   --green-deep: #164d3d;
   --green-teal: #28745b;
@@ -161,7 +166,7 @@ footer { border-color: #c8d8c8; color: var(--ink-soft); }
 .product-pane > section:first-child { text-align: center; padding: 36px 0 0 !important; }
 h1.display { max-width: 790px; margin: 24px auto 30px; }
 .badge { letter-spacing: .12em; font-size: 10px; }
-.pull { margin-inline: auto; font-size: 16px; line-height: 1.8; border-radius: 20px; background: linear-gradient(115deg, #ffffffb8, #f9f5e6b3); }
+.pull { margin-inline: auto; font-family: Arial, sans-serif; font-size: 16px; line-height: 1.8; border-radius: 20px; background: linear-gradient(115deg, #ffffffb8, #f9f5e6b3); }
 .section-head[style] { border-radius: 18px !important; }
 .check-grid { gap: 22px; }
 .check-card { padding: 24px; overflow: hidden; border-top: 2px solid #c6af70; }
